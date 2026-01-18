@@ -1,0 +1,3 @@
+C:/Users/Fiexer/Documents/SAFE/code_projects/fabricon_x/build/CMakeFiles/BeltProto.dir
+C:/Users/Fiexer/Documents/SAFE/code_projects/fabricon_x/build/CMakeFiles/edit_cache.dir
+C:/Users/Fiexer/Documents/SAFE/code_projects/fabricon_x/build/CMakeFiles/rebuild_cache.dir

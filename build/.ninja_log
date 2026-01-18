@@ -1,0 +1,13 @@
+# ninja log v7
+56	1097	7904290046768251	CMakeFiles/BeltProto.dir/src/main.cpp.obj	48875225dddee2de
+32	2059	7904300014112876	CMakeFiles/BeltProto.dir/src/Systems.cpp.obj	e7017ba9f0e8e393
+2060	2231	7904300034395213	BeltProto.exe	e7126f9fe82da7a6
+32	927	7904303851119641	CMakeFiles/BeltProto.dir/src/main.cpp.obj	48875225dddee2de
+36	2084	7904303851169654	CMakeFiles/BeltProto.dir/src/Systems.cpp.obj	e7017ba9f0e8e393
+2084	2249	7904303871639638	BeltProto.exe	e7126f9fe82da7a6
+30	1931	7904306665672657	CMakeFiles/BeltProto.dir/src/Systems.cpp.obj	e7017ba9f0e8e393
+1932	2077	7904306684692570	BeltProto.exe	e7126f9fe82da7a6
+7	1901	7904308713601058	CMakeFiles/BeltProto.dir/src/Systems.cpp.obj	e7017ba9f0e8e393
+1903	2051	7904308732561185	BeltProto.exe	e7126f9fe82da7a6
+158	6411	7904356216015382	CMakeFiles/BeltProto.dir/src/Systems.cpp.obj	e7017ba9f0e8e393
+6413	6941	7904356278545894	BeltProto.exe	e7126f9fe82da7a6
